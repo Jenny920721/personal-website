@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>吳宜臻｜個人網站</title>
+<meta name="description" content="吳宜臻的個人網站：東吳大學資訊管理學系，專長互動媒體、AI 與沉浸式體驗，收錄專題、課程作品與經歷。">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<!-- 分享預覽卡片（LINE／Facebook）：og:image 與 og:url 必須是「完整網址」。上線後請把 YOUR-DOMAIN 換成你的網站網址 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="吳宜臻｜個人網站">
+<meta property="og:description" content="互動媒體 × AI × 沉浸式體驗。東吳大學資訊管理學系，專題、課程作品與經歷。">
+<meta property="og:image" content="https://YOUR-DOMAIN/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div id="glow" aria-hidden="true"></div>
+<div id="prog"></div>
+<div class="bar"><div class="wrap">
+  <span class="brand">YI-CHEN</span>
+  <div class="tabs" id="nav" role="tablist" aria-label="主要分頁">
+    <button data-p="about" class="on">關於我</button>
+    <button data-p="work">作品集</button>
+    <button data-p="lab">3D 展間</button>
+    <button data-p="term">終端機</button>
+    <button data-p="contact">聯絡我</button>
+  </div>
+  <button id="theme" aria-label="切換深淺色 / Toggle theme">◐</button>
+  <button id="lang" aria-label="Switch to English">EN</button>
+</div></div>
+
+<main id="main" tabindex="-1"><div class="wrap">
+
+<section class="page on" id="about">
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="avatar-frame"><img class="avatar" src="images/profile.jpg" alt="吳宜臻" onerror="this.parentNode.remove()"></div>
+    <div class="scene" aria-hidden="true"><div class="ring"></div><div class="ring r2"></div><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <p class="eyebrow">WU YI-CHEN / PORTFOLIO</p>
+    <h1>吳宜臻</h1>
+    <p class="pos">INTERACTIVE × AI × IMMERSIVE</p>
+    <p class="lead" id="typ">以互動媒體驅動創新設計</p>
+    <p><span class="tag">東吳大學 資訊管理學系</span><span class="tag">UI/UX</span><span class="tag">雲端 × AI</span></p>
+    <a class="btn" href="#work">看作品集 →</a>
+    <a class="btn alt" id="dl" href="files/resume.pdf" download="吳宜臻_履歷.pdf">下載履歷 PDF</a>
+  </div>
+
+  <h2 data-k="01 / ABOUT">簡介</h2>
+  <div class="card rv"><p style="margin:0">大學期間完成「元宇宙模擬面試系統」專題，結合雲端運算、AI 與沉浸式平台，培養跨領域整合程式設計、UI/UX 與使用者體驗的能力。熱衷於互動媒體與智慧應用，以創新設計驅動沉浸式體驗。</p></div>
+
+  <h2 data-k="02 / EDUCATION">學業成績</h2>
+  <div class="stats rv">
+    <div class="stat"><b>前 7%</b>在校成績</div>
+    <div class="stat"><b>10 / 132</b>累積系排名</div>
+    <div class="stat"><b>87.45</b>學業成績平均</div>
+  </div>
+  <div class="card rv"><h3>東吳大學 資訊管理學系</h3><div class="meta">2021/06 ~ 2025/09</div>
+    <div class="bars-wrap"><div class="bars" id="bars"></div></div></div>
+  <div class="card rv"><h3>成績優異科目</h3><ul><li>資料視覺化 98</li><li>多媒體系統 98</li><li>雲端運算之規劃與管理 98</li></ul></div>
+
+  <h2 data-k="03 / SKILLS">專業技能</h2>
+  <div class="card rv">
+    <span class="tag">Figma</span><span class="tag">數位內容設計</span><span class="tag">系統分析與設計</span><span class="tag">Python</span><span class="tag">資料工程</span><span class="tag">機器學習</span><span class="tag">資料庫管理</span><span class="tag">Unity</span><span class="tag">Azure</span>
+    <ul>
+      <li>數位內容設計：<button class="cert" data-c="數位內容設計銀牌獎">期末專案獲銀牌獎</button></li>
+      <li>系統分析與設計：學期成績全班前三名</li>
+    </ul>
+  </div>
+
+  <h2 data-k="04 / TIMELINE">經歷年表</h2>
+  <p class="meta">工作、競賽、證照、社團依時間由新到舊排列，可用下方按鈕篩選。</p>
+  <div class="chips">
+    <button class="on" data-c="全部">全部</button><button data-c="工作">工作</button><button data-c="競賽">競賽</button><button data-c="證照">證照</button><button data-c="研習">研習</button><button data-c="社團">社團</button><button data-c="作品">作品</button>
+  </div>
+  <div id="tl"></div>
+</section>
+
+<section class="page" id="work">
+  <h2 data-k="PORTFOLIO">作品集</h2>
+  <div class="nchips" id="lvchips" aria-label="作品分類">
+    <button class="on" data-c="全部" aria-pressed="true">全部</button><button data-c="研究所" aria-pressed="false">研究所</button><button data-c="大學" aria-pressed="false">大學</button><button data-c="課外" aria-pressed="false">課外</button>
+  </div>
+  <p class="meta" data-lv="研究所">課程：互動媒體設計專題（2026/10）。以下兩個方案回應同一個設計提問，並附上解決方案展示影片。</p>
+  <div class="card rv" data-lv="研究所"><span class="lv lv-g">研究所</span>
+    <h3>設計提問（How Might We）</h3>
+    <p style="margin:6px 0">如何協助時間緊迫的研究生，在讀書空檔克服運動前的「認知抗拒」，達成有效率又好玩的活動？</p>
+    <ul>
+      <li>對象：時間緊迫的研究生</li>
+      <li>情境：讀書空檔</li>
+      <li>障礙：運動前的認知抗拒（pre-workout cognitive resistance）</li>
+      <li>目標：有效率、好玩的運動（efficient, playful movement）</li>
+    </ul>
+    <p style="margin:8px 0 0">兩個方案都採用遊戲化：完成運動可獲得虛擬點數，用來購買裝備、裝飾自己的小屋。</p>
+
+    <div class="sol">
+    <div class="solk">解決方案一</div>
+    <h3>Pain-Free Exercise × Gamification</h3>
+    <div class="meta">主打：不離開辦公桌也能運動</div>
+    <video class="vid" controls preload="metadata" playsinline poster="videos/pain-free-exercise-poster.jpg" aria-label="Pain-Free Exercise demo video"><source src="videos/pain-free-exercise.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video>
+    <div class="vcap">▲ 解決方案展示影片</div>
+    <p style="margin:8px 0 0">連續工作 90 分鐘後，桌角氣氛燈會悄悄變色提醒休息；準備好時點一下桌寵「小芽」即可開始。鏡頭即時偵測動作（深蹲、肩頸放鬆、眼球運動），智慧地墊感測腳底壓力確認確實發力，系統也會依場景（例如咖啡廳）推薦坐著就能做的運動。完成後小芽恢復精神、使用者獲得點數，可打造角色與房間。</p>
+    <p style="margin:8px 0 0"><span class="tag">Gamification</span><span class="tag">Desk Pet</span><span class="tag">Pose Tracking</span><span class="tag">Smart Mat</span></p>
+    <button class="btn" data-f="f3" data-u="https://spiffy-flan-c25e98.netlify.app/">預覽網站</button>
+    <a class="btn alt" href="https://spiffy-flan-c25e98.netlify.app/" target="_blank" rel="noopener">在新分頁開啟 ↗</a>
+    <div id="f3"></div>
+    </div>
+
+    <div class="sol">
+    <div class="solk">解決方案二</div>
+    <h3>Move//Sync</h3>
+    <div class="meta">主打：走出家門，解鎖未曾探索過的地區</div>
+    <video class="vid" controls preload="metadata" playsinline poster="videos/move-sync-poster.jpg" aria-label="Move//Sync demo video"><source src="videos/move-sync.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video>
+    <div class="vcap">▲ 解決方案展示影片</div>
+    <p style="margin:8px 0 0">使用者先設定運動習慣，再依心情（放鬆、標準、活力）選擇步行時搭配的歌單；地圖上能看到朋友分享的位置與已點亮的地標，結束後可查看並分享步行成果，也能參加好友挑戰與社群動態。獲得的點數可在 Closet 兌換裝備，裝飾自己的小屋。</p>
+    <p style="margin:8px 0 0"><span class="tag">Walking</span><span class="tag">Music</span><span class="tag">Map</span><span class="tag">Social Challenges</span></p>
+    <button class="btn" data-f="f4" data-u="https://move-sync.vercel.app/#/results">預覽網站</button>
+    <a class="btn alt" href="https://move-sync.vercel.app/#/results" target="_blank" rel="noopener">在新分頁開啟 ↗</a>
+    <div id="f4"></div>
+    </div>
+  </div>
+
+  <div class="card rv wk" data-lv="課外">
+    <button class="cert art" data-c="冰映萬物・瞳照真我" aria-label="放大作品圖片"><img src="images/pixai-ice-eyes.jpg" alt="冰映萬物・瞳照真我" loading="lazy"></button>
+    <div>
+    <span class="lv lv-x">課外</span>
+    <h3>《冰映萬物・瞳照真我》</h3>
+    <div class="meta">2026 PixAI 四週年創世幻想祭・2026/10/19 投稿</div>
+    <p style="margin:8px 0 0">以冰藍與銀白交織出夢幻靜謐的雪夜仙境，鏡之精靈「冰瞳」手持鑲嵌冰晶的幻蝶之鏡，於月光與湖泊間展現優雅而神祕的氣質。冰與鏡皆能映照萬物，卻不為自身留下倒影。傳說，冰瞳的鏡中始終映不出自己的身影，因為她本身就是鏡之精靈，亦是鏡中世界的化身。她以冰為形，以瞳為心，在映照萬物的同時，探尋自我的真實存在。</p>
+    <p style="margin:8px 0 0"><span class="tag">PixAI</span><span class="tag">AI 繪圖</span><span class="tag">奇幻角色</span></p>
+    <p style="margin:8px 0 0">🏆 獎金獵人競賽：372 件投稿中取得第 14 名</p>
+    <a class="btn" href="https://pixai.art/artwork/2067761340262699434" target="_blank" rel="noopener">在 PixAI 查看 ↗</a>
+    <a class="btn alt" href="https://contest.bhuntr.com/tw/96kgr7t717l96cnexa/article/4531/" target="_blank" rel="noopener">得獎名單 ↗</a>
+    </div>
+  </div>
+
+  <div class="card rv wk" data-lv="課外">
+    <div class="cover c2"><span>CHILL<br>RESONANCE<br>ISLAND</span></div>
+    <div>
+    <span class="lv lv-x">課外</span>
+    <h3>留白島</h3>
+    <div class="meta">2026/09/19 IxDA 會員日工作坊作品</div>
+    <p style="margin:8px 0 0">透過敲擊鍵盤切換不同的音樂，場景也會隨著節奏變換的互動式網站。</p>
+    <p style="margin:8px 0 0"><span class="tag">互動設計</span><span class="tag">音樂互動</span><span class="tag">工作坊</span></p>
+    <button class="btn" data-f="f2" data-u="https://chill-resonance-island.jima005.chatgpt.site/">預覽網站</button>
+    <a class="btn alt" href="https://chill-resonance-island.jima005.chatgpt.site/" target="_blank" rel="noopener">在新分頁開啟 ↗</a>
+    <div id="f2"></div>
+    </div>
+  </div>
+  <div class="card rv wk" data-lv="大學">
+    <div class="cover"><span>VR × AI</span></div>
+    <div>
+    <span class="lv lv-u">大學</span>
+    <h3>大學畢業專題：VeRy easy《元》你職夢</h3>
+    <div class="meta">指導教授：朱蕙君 老師</div>
+    <p style="margin:8px 0 0">與四位組員共同開發的 VR 模擬面試系統，透過 VR 與 AI 技術幫助求職者準備面試。於資訊應用服務創新競賽取得佳績，並在校內全系競賽中拿下第二名。</p>
+    <p style="margin:8px 0 0">🏆 以此專題獲獎：資訊應用服務創新競賽勞工培力訓練組第二名、產學合作組佳作、AI 時代校園智慧創新黑客松第二名。</p>
+    <p style="margin:8px 0 0"><span class="tag">Unity</span><span class="tag">Azure 雲端服務</span><span class="tag">Gemini</span><span class="tag">Meta Quest 2</span></p>
+    <ul>
+      <li><b>🌐 網站設計：</b>打造專案展示網站，介紹系統功能與應用場景</li>
+      <li><b>📊 PPT 視覺製作：</b>負責面試教學影片中的簡報與視覺呈現，並運用 Copilot 生成教學圖片。</li>
+      <li><b>✍️ 面試問題與建議規劃：</b>設計多樣化面試問題與標準回答範例，包含自我介紹與經驗整合。</li>
+      <li><b>🛠️ 技術與架構整合：</b>搭配 Unity 虛擬面試場景與 Azure 雲端語音與文本分析服務。</li>
+    </ul>
+    <button class="btn" data-f="f1" data-u="https://a0981561719.wixsite.com/unity">預覽網站</button>
+    <a class="btn alt" href="https://a0981561719.wixsite.com/unity" target="_blank" rel="noopener">在新分頁開啟 ↗</a>
+    <div class="gal" data-k="勞工培力訓練組,產學合作組,黑客松競賽獎狀"></div>
+    <div id="f1"></div>
+    </div>
+  </div>
+
+  <h2 data-k="COURSE WORKS" data-lv="大學">大學課程作品</h2>
+  <p class="meta" data-lv="大學">各課程的實作成果，點作品下方的 QR code 可放大，用手機掃描即可觀看展示影片或 Figma 成果。</p>
+  <div class="cgrid" id="cw"></div>
+  <h2 data-k="MORE" data-lv="大學">更多課程實作</h2>
+  <div class="grid" id="cm"></div>
+  <p class="meta" style="margin-top:24px">若上方網站預覽沒有顯示內容（部分網站不允許被嵌入），請使用「在新分頁開啟」。</p>
+</section>
+
+<section class="page" id="lab">
+  <h2 data-k="3D / INTERACTIVE">3D 互動展間</h2>
+  <p class="meta">拖曳可旋轉場景，滑過球體會放大，點擊球體可查看相關經歷。也可以用下方按鈕選擇。</p>
+  <div id="stage"><span class="hint">拖曳旋轉・點擊球體</span></div>
+  <div class="nchips" id="nodechips" aria-label="選擇節點"></div>
+  <div class="card" id="nodeinfo" aria-live="polite"><h3>點擊任一顆球體</h3><p style="margin:0">每顆球體代表一個我熟悉的領域，點擊後會顯示對應的經歷。</p></div>
+</section>
+
+<section class="page" id="term">
+  <h2 data-k="TERMINAL">終端機履歷</h2>
+  <p class="meta">在終端機輸入指令查看我的資料，例如 <code>help</code>、<code>exp</code>、<code>certs</code>。</p>
+  <div class="tm" id="tbox">
+    <div class="tm-bar"><i></i><i></i><i></i><span>yichen@portfolio: ~</span></div>
+    <div id="tout" role="log" aria-live="polite"></div>
+    <div class="tm-in"><b>yichen@portfolio:~$</b><input id="tin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="終端機指令輸入"></div>
+  </div>
+  <div class="tm-chips" id="tchips" aria-label="常用指令"></div>
+</section>
+
+<section class="page" id="contact">
+  <h2 data-k="CONTACT">聯絡我</h2>
+  <div class="grid">
+    <div class="card rv"><h3>Email</h3><a href="mailto:a0981561719@gmail.com">a0981561719@gmail.com</a></div>
+    <div class="card rv"><h3>Instagram</h3><a href="https://www.instagram.com/jenny920721?stkn=dzFpNGcydm5ycWxu" target="_blank" rel="noopener">@jenny920721</a></div>
+    <div class="card rv"><h3>Facebook</h3><a href="https://www.facebook.com/share/1GfME3uPEV/">吳宜臻</a></div>
+    <div class="card rv"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/宜臻-吳-04b444275?utm_source=share_via&utm_content=profile&utm_medium=member_android">吳宜臻</a></div>
+  </div>
+</section>
+
+</div></main>
+<footer>© 2026 WuYiChen</footer>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><h3 id="mt" style="margin-top:0"></h3><div id="mb"></div><button class="btn" id="mx">關閉</button></div></div>
+<script src="js/i18n.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
